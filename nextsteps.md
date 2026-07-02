@@ -1,0 +1,1 @@
+Possibili passi successivi quando vuoi: collegare i dati reali (basta passare i numeri veri a buildNarration.ts), estendere l'highlight a livello di elemento anche su barre/waterfall, oppure iniziare la Fase 2 con l'avatar in streaming (Tavus / HeyGen) sopra questa base.

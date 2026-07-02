@@ -1,0 +1,461 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* MEF Official Colors */
+    --background: 221 20% 98%;
+    --foreground: 221 90% 31%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 221 90% 31%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 221 90% 31%;
+
+    /* Primary: MEF Blue #093697 */
+    --primary: 221 90% 31%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 221 80% 45%;
+    --primary-dark: 208 76% 15%;  /* #0a2644 - MEF Dark */
+
+    /* Secondary: MEF Gold #c49308 */
+    --secondary: 221 40% 96%;
+    --secondary-foreground: 221 90% 31%;
+
+    /* Gold Accent #c49308 */
+    --accent: 43 93% 40%;
+    --accent-foreground: 221 90% 31%;
+    --gold: 43 93% 40%;           /* #c49308 - MEF Gold */
+    --gold-light: 43 85% 55%;     /* Lighter gold */
+    --gold-dark: 43 93% 30%;      /* Darker gold for contrast */
+
+    /* MEF Color Palette */
+    --blue-1: 221 90% 31%;   /* #093697 - MEF Primary Blue */
+    --blue-2: 210 100% 30%;  /* #004d99 - MEF Azzurro */
+    --blue-3: 210 85% 40%;   /* Lighter azzurro */
+    --blue-4: 210 75% 80%;   /* #cce0f5 - MEF Celeste */
+    --blue-5: 221 50% 70%;   /* Lightest blue */
+
+    --gold-1: 43 93% 40%;    /* #c49308 - MEF Gold */
+    --gold-2: 43 85% 55%;    /* Lighter gold */
+    --gold-3: 43 60% 75%;    /* Very light gold */
+    --gold-4: 0 0% 78%;      /* #C1C3C8 */
+
+    /* Chart colors - MEF Official */
+    --chart-1: 221 90% 31%;   /* #093697 - MEF Primary Blue */
+    --chart-2: 43 93% 40%;    /* #c49308 - MEF Gold */
+    --chart-3: 210 100% 30%;  /* #004d99 - MEF Azzurro */
+    --chart-4: 43 85% 55%;    /* Light Gold */
+    --chart-5: 221 80% 40%;   /* Light Blue */
+    --chart-6: 172 100% 26%;  /* #008571 - MEF Verde Acqua */
+    --navy: 221 90% 31%;      /* #093697 - MEF Primary Blue */
+    --amber: 43 93% 40%;      /* #c49308 - MEF Gold */
+
+    /* Additional MEF Colors */
+    --azzurro: 210 100% 30%;       /* #004d99 */
+    --celeste: 210 75% 80%;        /* #cce0f5 */
+    --grigio: 206 33% 28%;         /* #2f475e */
+    --verde-acqua: 172 100% 26%;   /* #008571 */
+    --mef-dark: 208 76% 15%;       /* #0a2644 */
+
+    /* Muted */
+    --muted: 221 25% 93%;
+    --muted-foreground: 221 25% 45%;
+
+    --destructive: 0 60% 55%;  /* #cc334d - MEF Danger */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 221 25% 88%;
+    --input: 221 25% 88%;
+    --ring: 221 90% 31%;
+
+    --radius: 0.5rem;
+
+    /* Flashcard accent colors */
+    --flashcard-red: 0 60% 55%;      /* MEF Danger */
+    --flashcard-green: 172 100% 26%; /* MEF Verde Acqua */
+    --flashcard-cyan: 210 100% 30%;  /* MEF Azzurro */
+    --flashcard-yellow: 43 93% 40%;  /* MEF Gold */
+    --flashcard-orange: 25 95% 55%;
+    --flashcard-purple: 270 60% 55%;
+
+    /* Sidebar */
+    --sidebar-background: 221 90% 31%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 43 93% 40%;
+    --sidebar-primary-foreground: 221 90% 31%;
+    --sidebar-accent: 210 100% 30%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 221 70% 40%;
+    --sidebar-ring: 43 93% 40%;
+
+    /* Hero gradient - MEF Blue */
+    --hero-gradient: linear-gradient(135deg, hsl(208 76% 15%) 0%, hsl(221 90% 31%) 50%, hsl(221 80% 45%) 100%);
+
+    /* Gold gradient - MEF Gold */
+    --gold-gradient: linear-gradient(90deg, hsl(43 93% 30%) 0%, hsl(43 93% 40%) 50%, hsl(43 85% 55%) 100%);
+  }
+
+  .dark {
+    --background: 221 40% 10%;
+    --foreground: 221 20% 98%;
+
+    --card: 221 40% 14%;
+    --card-foreground: 221 20% 98%;
+
+    --popover: 221 40% 14%;
+    --popover-foreground: 221 20% 98%;
+
+    --primary: 43 93% 40%;        /* MEF Gold for dark mode */
+    --primary-foreground: 221 90% 31%;
+    --primary-light: 43 85% 55%;
+    --primary-dark: 43 93% 30%;
+
+    --secondary: 221 35% 20%;
+    --secondary-foreground: 221 20% 98%;
+
+    --accent: 221 70% 45%;
+    --accent-foreground: 221 20% 98%;
+
+    --muted: 221 35% 18%;
+    --muted-foreground: 221 25% 65%;
+
+    --destructive: 0 60% 40%;     /* MEF Danger dark */
+    --destructive-foreground: 221 20% 98%;
+
+    --border: 221 35% 22%;
+    --input: 221 35% 22%;
+    --ring: 43 93% 40%;
+
+    --sidebar-background: 221 50% 12%;
+    --sidebar-foreground: 210 20% 98%;
+    --sidebar-primary: 43 93% 40%;
+    --sidebar-primary-foreground: 221 90% 31%;
+    --sidebar-accent: 221 40% 18%;
+    --sidebar-accent-foreground: 210 20% 98%;
+    --sidebar-border: 221 35% 22%;
+    --sidebar-ring: 43 93% 40%;
+    --navy: 221 70% 60%;
+    --amber: 43 85% 60%;          /* MEF Gold lighter */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Titillium Web', sans-serif;
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Titillium Web', sans-serif;
+    font-weight: 600;
+  }
+
+  /* Prevent layout shift on header transitions */
+  header img {
+    image-rendering: -webkit-optimize-contrast;
+    transform: translateZ(0);
+  }
+
+  /* Prevent horizontal overflow */
+  #root {
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  .container {
+    max-width: 100%;
+  }
+
+  /* Only apply overflow-x to hero sections, not main content */
+  section.hero-section,
+  section[class*="hero"] {
+    overflow-x: clip;
+  }
+
+  /* Prevent Framer Motion animations from causing overflow */
+  [data-framer-component-type] {
+    max-width: 100%;
+  }
+
+  /* Main content should not have overflow-x to allow sticky */
+  main {
+    overflow-x: visible;
+  }
+}
+
+@layer components {
+  .hero-gradient {
+    background: var(--hero-gradient);
+  }
+
+  .gold-gradient {
+    background: var(--gold-gradient);
+  }
+
+  .gold-text {
+    background: var(--gold-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .flashcard-border-red {
+    border-left: 4px solid hsl(var(--flashcard-red));
+  }
+
+  .flashcard-border-green {
+    border-left: 4px solid hsl(var(--flashcard-green));
+  }
+
+  .flashcard-border-cyan {
+    border-left: 4px solid hsl(var(--flashcard-cyan));
+  }
+
+  .flashcard-border-yellow {
+    border-left: 4px solid hsl(var(--flashcard-yellow));
+  }
+
+  .flashcard-border-orange {
+    border-left: 4px solid hsl(var(--flashcard-orange));
+  }
+
+  .flashcard-border-purple {
+    border-left: 4px solid hsl(var(--flashcard-purple));
+  }
+
+  .flashcard-number-red {
+    color: hsl(var(--flashcard-red));
+  }
+
+  .flashcard-number-green {
+    color: hsl(var(--flashcard-green));
+  }
+
+  .flashcard-number-cyan {
+    color: hsl(var(--flashcard-cyan));
+  }
+
+  .flashcard-number-yellow {
+    color: hsl(var(--flashcard-yellow));
+  }
+
+  .flashcard-number-orange {
+    color: hsl(var(--flashcard-orange));
+  }
+
+  .flashcard-number-purple {
+    color: hsl(var(--flashcard-purple));
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.4s ease-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .stagger-1 { animation-delay: 0.1s; }
+  .stagger-2 { animation-delay: 0.2s; }
+  .stagger-3 { animation-delay: 0.3s; }
+  .stagger-4 { animation-delay: 0.4s; }
+  .stagger-5 { animation-delay: 0.5s; }
+  .stagger-6 { animation-delay: 0.6s; }
+
+  .hero-data-layer {
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.18), transparent 55%),
+      radial-gradient(circle at 80% 0%, rgba(255, 255, 255, 0.12), transparent 50%),
+      linear-gradient(120deg, rgba(255, 255, 255, 0.12) 0%, transparent 45%),
+      linear-gradient(300deg, rgba(255, 255, 255, 0.08) 0%, transparent 60%),
+      linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 420px 420px, 320px 320px, 220px 220px, 280px 280px, 140px 140px, 140px 140px;
+    mix-blend-mode: screen;
+    opacity: 0.25;
+  }
+
+  .hero-data-gradient {
+    background: linear-gradient(180deg, rgba(3, 8, 24, 0) 0%, rgba(3, 8, 24, 0.65) 60%, rgba(3, 8, 24, 0.95) 100%);
+  }
+
+  .animate-data-float {
+    animation: dataFloat 18s ease-in-out infinite;
+  }
+
+  .animate-data-glow {
+    animation: dataGlow 3.5s ease-in-out infinite;
+  }
+
+  .animate-data-ticker {
+    animation: dataTicker 40s linear infinite;
+  }
+
+  .reveal-section {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+    will-change: opacity, transform;
+  }
+
+  .reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @keyframes dataFloat {
+    0% {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    50% {
+      transform: translate3d(0, -16px, 0) scale(1.02);
+    }
+    100% {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+  }
+
+  @keyframes dataGlow {
+    0% {
+      opacity: 0.65;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+    }
+    50% {
+      opacity: 1;
+      text-shadow: 0 0 14px rgba(255, 255, 255, 0.45);
+    }
+    100% {
+      opacity: 0.65;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+    }
+  }
+
+  @keyframes dataTicker {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+/* Rimuove outline al click su SVG, canvas e container Recharts */
+svg:focus,
+svg *:focus,
+canvas:focus,
+.recharts-wrapper:focus,
+.recharts-surface:focus {
+  outline: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-data-float,
+  .animate-data-glow,
+  .animate-data-ticker {
+    animation: none !important;
+  }
+
+  .reveal-section {
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Digital Human — aggiunte locali al replica della dashboard
+   (apple-card non era definito nel progetto sorgente: lo definiamo qui)
+   ───────────────────────────────────────────────────────────────────────── */
+@layer components {
+  .apple-card {
+    @apply bg-card text-card-foreground rounded-2xl border border-border/60;
+    box-shadow:
+      0 1px 2px rgba(9, 54, 151, 0.05),
+      0 10px 30px -16px rgba(9, 54, 151, 0.18);
+    backdrop-filter: saturate(1.1);
+  }
+}
+
+@layer utilities {
+  /* Anello luminoso applicato alla card di cui l'assistente sta parlando */
+  .dh-highlight {
+    position: relative;
+    z-index: 10;
+    border-radius: 1rem;
+    transform: translateZ(0) scale(1.012);
+    animation: dhPulse 1.6s ease-in-out infinite;
+  }
+  @keyframes dhPulse {
+    0%, 100% {
+      box-shadow:
+        0 0 0 3px hsl(var(--gold) / 0.45),
+        0 0 22px 2px hsl(var(--gold) / 0.26);
+    }
+    50% {
+      box-shadow:
+        0 0 0 4px hsl(var(--gold) / 0.7),
+        0 0 36px 6px hsl(var(--gold) / 0.45);
+    }
+  }
+  /* Elementi non evidenziati di un grafico vengono attenuati */
+  .dh-dim { opacity: 0.4; transition: opacity 0.3s ease; }
+
+  /* Onda audio dell'assistente mentre parla */
+  @keyframes dhSpeak {
+    0%, 100% { transform: scaleY(0.35); }
+    50%      { transform: scaleY(1); }
+  }
+}
